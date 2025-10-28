@@ -1,0 +1,19 @@
+.infobar {
+  margin-top: 16px;
+  display: flex;
+  justify-content: space-evenly;
+}
+.infobar-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.infobar-icon {
+  width: 20px;
+  height: 20px;
+}
+.infobar-text {
+  font-size: 12px;
+  font-weight: 700;
+  color: #555;
+}

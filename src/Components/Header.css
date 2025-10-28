@@ -1,0 +1,40 @@
+.header {
+  padding: 0 40px;
+  margin: 16px 8px;
+}
+
+.top-section {
+  padding-bottom: 16px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.top-section h1 {
+  font-weight: 700;
+  font-size: 28px;
+}
+
+.nav-icons {
+  padding: 10px 0;
+  list-style: none;
+  display: flex;
+  gap: 1.2rem;
+}
+.nav-icons li {
+  cursor: pointer;
+}
+
+.nav-links {
+  display: flex;
+  justify-content: center;
+  gap: 4rem;
+  margin: 16px 0;
+}
+
+.nav-links a {
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: 700;
+  color: #323334;
+}
