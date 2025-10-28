@@ -1,6 +1,7 @@
 // import { useState } from 'react'
 import Header from "./Components/Header";
 import Infobar from "./Components/Infobar";
+import Banner from "./Components/Banner";
 
 import "./App.css";
 
@@ -11,6 +12,7 @@ function App() {
     <>
       <Header />
       <Infobar />
+      <Banner />
     </>
   );
 }

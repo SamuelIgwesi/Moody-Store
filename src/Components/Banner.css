@@ -1,0 +1,26 @@
+.banner-image {
+  max-width: 100%;
+  margin-top: 8px;
+  object-fit: cover;
+}
+.banner-text {
+  position: absolute;
+  top: 55%;
+  left: 50%;
+}
+.banner-text h5 {
+  color: #323334;
+  font-size: 22px;
+  margin-bottom: 16px;
+}
+.banner-text h1 {
+  color: #a86a3d;
+  font-size: 48px;
+}
+.banner-text button {
+  background-color: transparent;
+  margin-top: 24px;
+  padding: 12px 24px;
+  border: 1px solid #323334;
+  cursor: pointer;
+}
