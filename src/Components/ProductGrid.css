@@ -1,0 +1,109 @@
+/* TOP PRODUCT GRID */
+.top-product-grid {
+  display: grid;
+  grid-template-columns: 600px 600px;
+  gap: 20px;
+  padding: 20px;
+}
+.top-product-grid .product-card {
+  height: 250px;
+  display: flex;
+  justify-content: space-evenly;
+}
+.top-product-grid .product-card:nth-child(1) {
+  background-color: #fafafa;
+}
+.top-product-grid .product-card:nth-child(2) {
+  background-color: #eae9e7;
+}
+.top-product-grid .product-label {
+  width: 400px;
+  font-size: 28px;
+  align-content: center;
+}
+.top-product-grid .product-card button {
+  background-color: transparent;
+  border: 1px solid #323334;
+  padding: 8px 16px;
+  margin-top: 20px;
+  cursor: pointer;
+}
+
+/* BOTTOM PRODUCT GRID */
+
+.bottom-product-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  padding: 20px;
+}
+
+.bottom-product-grid .product-card {
+  height: 350px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  position: relative;
+  overflow: hidden;
+}
+
+.bottom-product-grid .product-card img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+}
+
+.bottom-product-grid .product-card h3 {
+  font-size: 14px;
+  margin: 10px 0;
+}
+.bottom-product-grid .product-card .star-ratings {
+  width: 90px;
+  height: 14px;
+}
+.bottom-product-grid .product-card .product-price {
+  font-size: 16px;
+  font-weight: 700;
+  color: #323334;
+  margin-bottom: 10px;
+}
+
+/* OVERLAY FOR PRODUCTS*/
+.bottom-product-grid .product-card:nth-child(1) img {
+  height: 100%;
+}
+.bottom-product-grid .product-card:nth-child(8) img {
+  height: 100%;
+}
+.product-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(50, 50, 50, 0.65);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  color: white;
+}
+
+.product-overlay h2 {
+  font-size: 22px;
+  margin-bottom: 10px;
+}
+
+.product-overlay p {
+  font-size: 14px;
+  margin-bottom: 20px;
+}
+
+.product-overlay button {
+  background-color: transparent;
+  border: 1px solid white;
+  padding: 8px 16px;
+  cursor: pointer;
+  color: white;
+}
