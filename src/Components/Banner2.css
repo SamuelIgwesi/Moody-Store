@@ -1,0 +1,41 @@
+.banner2-image {
+  max-width: 100%;
+  margin-top: 8px;
+  object-fit: cover;
+}
+.banner2-text {
+  padding: 3rem 5rem;
+  width: 500px;
+  height: 300px;
+  position: absolute;
+  background-color: rgba(255, 255, 255, 0.9);
+  top: 330%;
+  left: 10%;
+}
+.banner2-text h2 {
+  color: #323334;
+  margin-bottom: 20px;
+  font-size: 28px;
+  font-weight: 700;
+}
+.banner2-text h2:nth-child(2) {
+  color: #7b5136;
+}
+.banner2-text h2:nth-child(2) span {
+  margin-left: 2rem;
+  text-align: center;
+  font-size: 20px;
+}
+.banner2-text p {
+  margin-top: 10px;
+  width: 300px;
+  font-size: 16px;
+  font-weight: 300;
+}
+.banner2-text button {
+  background-color: transparent;
+  margin-top: 24px;
+  padding: 12px 24px;
+  border: 1px solid #323334;
+  cursor: pointer;
+}

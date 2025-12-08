@@ -3,6 +3,7 @@ import Header from "./Components/Header";
 import Infobar from "./Components/Infobar";
 import Banner from "./Components/Banner";
 import ProductGrid from "./Components/ProductGrid";
+import Banner2 from "./Components/Banner2";
 
 import "./App.css";
 
@@ -15,6 +16,7 @@ function App() {
       <Infobar />
       <Banner />
       <ProductGrid />
+      <Banner2 />
     </>
   );
 }
